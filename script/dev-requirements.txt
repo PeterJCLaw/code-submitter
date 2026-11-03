@@ -6,13 +6,13 @@
 #
 aiosqlite==0.22.1
     # via
-    #   -r requirements.txt
+    #   -r script/../requirements.txt
     #   databases
 alembic==1.19.2
-    # via -r requirements.txt
+    # via -r script/../requirements.txt
 anyio==4.15.1
     # via
-    #   -r requirements.txt
+    #   -r script/../requirements.txt
     #   httpx
     #   starlette
 ast-serialize==0.13.1
@@ -27,9 +27,9 @@ backports-tarfile==1.2.0
     # via jaraco-context
 build==1.6.1
     # via pip-tools
-certifi==2026.7.22
+certifi==2026.10.23
     # via
-    #   -r requirements.txt
+    #   -r script/../requirements.txt
     #   httpcore
     #   httpx
     #   requests
@@ -42,12 +42,12 @@ click==8.5.0
 cryptography==50.0.2
     # via secretstorage
 databases[sqlite]==0.7.0
-    # via -r requirements.txt
+    # via -r script/../requirements.txt
 docutils==0.23
     # via readme-renderer
 exceptiongroup==1.3.1
     # via
-    #   -r requirements.txt
+    #   -r script/../requirements.txt
     #   anyio
 flake8==7.4.1
     # via
@@ -82,23 +82,23 @@ flake8-tuple==0.4.1
     # via -r script/linting/requirements.txt
 greenlet==3.5.6
     # via
-    #   -r requirements.txt
+    #   -r script/../requirements.txt
     #   sqlalchemy
 h11==0.16.0
     # via
-    #   -r requirements.txt
+    #   -r script/../requirements.txt
     #   httpcore
 httpcore==1.0.9
     # via
-    #   -r requirements.txt
+    #   -r script/../requirements.txt
     #   httpx
 httpx==0.28.1
-    # via -r requirements.txt
+    # via -r script/../requirements.txt
 id==1.6.1
     # via twine
 idna==3.20
     # via
-    #   -r requirements.txt
+    #   -r script/../requirements.txt
     #   anyio
     #   httpx
     #   requests
@@ -119,20 +119,20 @@ jeepney==0.9.0
     #   keyring
     #   secretstorage
 jinja2==3.1.6
-    # via -r requirements.txt
+    # via -r script/../requirements.txt
 keyring==25.7.0
     # via twine
 librt==0.16.0
     # via mypy
 mako==1.4.3
     # via
-    #   -r requirements.txt
+    #   -r script/../requirements.txt
     #   alembic
 markdown-it-py==4.2.0
     # via rich
 markupsafe==3.0.4
     # via
-    #   -r requirements.txt
+    #   -r script/../requirements.txt
     #   jinja2
     #   mako
 mccabe==0.7.0
@@ -180,9 +180,9 @@ pyproject-hooks==1.3.3
     #   build
     #   pip-tools
 python-multipart==0.0.32
-    # via -r requirements.txt
+    # via -r script/../requirements.txt
 pyyaml==6.0.3
-    # via -r requirements.txt
+    # via -r script/../requirements.txt
 readme-renderer==46.0
     # via twine
 requests==2.34.2
@@ -203,16 +203,16 @@ six==1.17.0
     #   flake8-tuple
 sqlalchemy==1.4.54
     # via
-    #   -r requirements.txt
+    #   -r script/../requirements.txt
     #   alembic
     #   databases
 sqlalchemy-stubs==0.4
     # via -r script/typing/requirements.txt
 starlette==1.7.0
-    # via -r requirements.txt
+    # via -r script/../requirements.txt
 tomli==2.5.0
     # via
-    #   -r requirements.txt
+    #   -r script/../requirements.txt
     #   alembic
     #   build
     #   mypy
@@ -227,7 +227,7 @@ types-setuptools==84.0.0.20261006
     # via -r script/typing/requirements.txt
 typing-extensions==4.16.0
     # via
-    #   -r requirements.txt
+    #   -r script/../requirements.txt
     #   alembic
     #   anyio
     #   cryptography
